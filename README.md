@@ -2,8 +2,12 @@
 
 Xiaomi 17 Ultra용 독립 Android 카메라 앱입니다. 일반 사진에서는 장면에 맞춰 색을 보정하고, **PRO 보케**에서는 초점을 둔 피사체와 배경 사이의 흐림을 조절할 수 있습니다. 촬영과 처리는 기기 안에서 이루어집니다.
 
-> **1.0.0 배포 준비 중**
-> 일부 모델과 라이브러리의 재배포 조건을 확인하고 있습니다. 현재 공개된 APK는 없습니다. [배포 현황 보기](guide/releases.md)
+**[Xieca Essential 1.0.0 APK 다운로드](https://github.com/kimbad1992/xieca-essential/releases/download/v1.0.0/Xieca-Essential-1.0.0.apk)** · 532.4 MiB · Xiaomi 17 Ultra · arm64-v8a
+
+[릴리스 노트](https://github.com/kimbad1992/xieca-essential/releases/tag/v1.0.0) · [설치와 파일 확인](guide/releases.md) · [촬영 가이드](guide/shooting.md)
+
+> **배포 안내**
+> 권리자 요청이나 라이선스 문제 등이 발생하면 사전 안내 없이 언제든 APK 배포를 중단하거나 이 저장소를 폐쇄할 수 있습니다.
 
 ## 어떤 사진을 찍고 싶으신가요?
 
@@ -29,8 +33,10 @@ Xiaomi 17 Ultra와 18 Pro Max의 기본 카메라에서 촬영, 색상 처리, �
 - [촬영 가이드](guide/shooting.md) · 배율, 근접 촬영, 야간, PRO 보케, 저장 재시도
 - [사진 처리 방식](guide/processing.md) · YUV와 JPEG 입력, High와 Low 선택, NPU, HDR
 - [개인정보와 사진 관리](guide/privacy.md) · 권한, 사진 저장 위치, 임시 원본, 공유 시 주의점
-- [배포 현황과 지원 범위](guide/releases.md) · 1.0.0 확인 범위와 설치 파일 공개 상태
+- [배포 현황과 지원 범위](guide/releases.md) · 1.0.0 설치 방법, 파일 확인, 지원 기기
 
----
+## 라이선스와 권리
+
+[MIT 라이선스](https://github.com/kimbad1992/xieca-essential/blob/main/LICENSE)는 프로젝트가 직접 작성한 공개 안내 문서에만 적용됩니다. APK와 앱 코드, AI 모델, 가중치, 라이브러리, 사진 등은 적용 범위에서 제외됩니다. 각 구성 요소의 권리는 해당 권리자에게 있습니다. [제3자 권리 고지](https://github.com/kimbad1992/xieca-essential/blob/main/NOTICE.md)에서 세부 사항과 문의 방법을 확인할 수 있습니다.
 
 Xieca Essential은 Xiaomi, Leica, Qualcomm과 제휴하거나 해당 회사의 인증을 받은 제품이 아닙니다. 제품명과 상표는 각 권리자에게 귀속됩니다.
