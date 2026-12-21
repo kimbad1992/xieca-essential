@@ -2,14 +2,14 @@
 
 Xiaomi 17 Ultra용 독립 Android 카메라 앱입니다. 일반 사진에서는 장면에 맞춰 색을 보정하고, **PRO 보케**에서는 초점을 둔 피사체와 배경 사이의 흐림을 조절할 수 있습니다. 촬영과 처리는 기기 안에서 이루어집니다.
 
-**[Xieca Essential 1.0.1 APK 다운로드](https://github.com/kimbad1992/xieca-essential/releases/download/v1.0.1/Xieca-Essential-1.0.1.apk)** · 532.4 MiB · Xiaomi 17 Ultra · arm64-v8a
+**[Xieca Essential 1.1.0 APK 다운로드](https://github.com/kimbad1992/xieca-essential/releases/download/v1.1.0/Xieca-Essential-1.1.0.apk)** · 532.4 MiB · Xiaomi 17 Ultra · arm64-v8a
 
-[릴리스 노트](https://github.com/kimbad1992/xieca-essential/releases/tag/v1.0.1) · [설치와 파일 확인](guide/releases.md) · [촬영 가이드](guide/shooting.md)
+[릴리스 노트](https://github.com/kimbad1992/xieca-essential/releases/tag/v1.1.0) · [설치와 파일 확인](guide/releases.md) · [촬영 가이드](guide/shooting.md)
 
 > **배포 안내**
 > 권리자 요청이나 라이선스 문제 등이 발생하면 사전 안내 없이 언제든 APK 배포를 중단하거나 이 저장소를 폐쇄할 수 있습니다.
 
-**1.0.1에서 달라진 점** · PRO 보케에 필터 전후 비교 화면을 추가했습니다. 손 주변의 경계 처리를 수정하고 Spot 보케의 처리 제한 시간을 늘렸습니다. [변경 내역과 업데이트 방법](guide/releases.md)을 확인하세요.
+**1.1.0에서 달라진 점** · M9과 M10-R 일반 사진의 HDR 밝기를 조정했습니다. 창가나 조명 주변의 밝은 면과 가는 윤곽을 구분할 때 촬영 원본의 밝기도 함께 사용합니다. [변경 내역과 업데이트 방법](guide/releases.md)을 확인하세요.
 
 ## 처음 설치한다면
 
@@ -44,7 +44,7 @@ Xiaomi 17 Ultra와 18 Pro Max의 기본 카메라에서 촬영, 색상 처리, �
 
 **35 mm에서도 두 렌즈로 깊이를 측정하나요?**
 
-1.0.1의 35 mm와 75 mm 모두 제조사 카메라에서 받은 사진 한 장으로 깊이를 추정합니다. 카메라가 그 사진을 만드는 과정에서 여러 프레임을 합성할 수 있습니다. 손이나 안경테의 경계가 어색하면 [PRO 보케 촬영 팁](guide/shooting.md#pro-보케)을 참고하세요.
+1.1.0의 35 mm와 75 mm 모두 제조사 카메라에서 받은 사진 한 장으로 깊이를 추정합니다. 카메라가 그 사진을 만드는 과정에서 여러 프레임을 합성할 수 있습니다. 손이나 안경테의 경계가 어색하면 [PRO 보케 촬영 팁](guide/shooting.md#pro-보케)을 참고하세요.
 
 **야간에 High가 표시돼도 괜찮나요?**
 
@@ -55,7 +55,7 @@ Xiaomi 17 Ultra와 18 Pro Max의 기본 카메라에서 촬영, 색상 처리, �
 - [촬영 가이드](guide/shooting.md) · 배율, 근접 촬영, 야간, PRO 보케, 저장 재시도
 - [사진 처리 방식](guide/processing.md) · YUV와 JPEG 입력, High와 Low 선택, NPU, HDR
 - [개인정보와 사진 관리](guide/privacy.md) · 권한, 사진 저장 위치, 임시 원본, 공유 시 주의점
-- [배포 현황과 지원 범위](guide/releases.md) · 1.0.1 설치 방법, 파일 확인, 지원 기기
+- [배포 현황과 지원 범위](guide/releases.md) · 1.1.0 설치 방법, 파일 확인, 지원 기기
 
 ## 라이선스와 권리
 
