@@ -2,16 +2,24 @@
 
 Xiaomi 17 Ultra용 독립 Android 카메라 앱입니다. **M9·M10-R**으로 색을 보정하고 **PRO 보케**로 인물을 촬영할 수 있습니다. 이미 찍은 사진도 여러 장 골라 기기에서 한 번에 보정할 수 있습니다.
 
-**[Xieca Essential 1.1.2 APK 다운로드](https://github.com/kimbad1992/xieca-essential/releases/download/v1.1.2/Xieca-Essential-1.1.2.apk)** · 532.5 MiB · `arm64-v8a`
+**[Xieca Essential 1.1.3 APK 다운로드](https://github.com/kimbad1992/xieca-essential/releases/download/v1.1.3/Xieca-Essential-1.1.3.apk)** · 532.6 MiB · `arm64-v8a`
 
-**1.1.1 이하 사용자는 위 APK를 받아 기존 앱 위에 한 번 설치하세요.** 1.1.2부터는 앱 안에서 다음 버전을 확인하고 받을 수 있습니다.
+**1.1.2를 쓰고 계신가요?** 상단 **Xieca 로고 → 앱 업데이트 → 지금 확인**에서 1.1.3을 받을 수 있습니다. 처음 설치하거나 1.1.1 이하를 사용한다면 위 APK를 직접 받으세요.
 
-[릴리스 노트](https://github.com/kimbad1992/xieca-essential/releases/tag/v1.1.2) · [설치와 업데이트](guide/releases.md) · [촬영 가이드](guide/shooting.md) · [갤러리 보정](guide/gallery.md)
+[릴리스 노트](https://github.com/kimbad1992/xieca-essential/releases/tag/v1.1.3) · [설치와 업데이트](guide/releases.md) · [촬영 가이드](guide/shooting.md) · [갤러리 보정](guide/gallery.md)
 
 > **배포 안내**
 > 권리자 요청이나 라이선스 문제 등이 발생하면 사전 안내 없이 언제든 APK 배포를 중단하거나 이 저장소를 폐쇄할 수 있습니다.
 
-## 1.1.2에서 달라진 점
+## 1.1.3에서 달라진 점
+
+- **줌 바**를 미리보기 안쪽 하단으로 옮겼습니다. PRO 보케에서는 같은 자리에 35 mm·75 mm 선택 버튼과 조리개 슬라이더가 나타납니다.
+- **상하단 배경**은 검은색으로 고정됩니다. 밝은 곳과 어두운 곳을 번갈아 비춰도 메뉴와 셔터 주변의 색이 바뀌지 않습니다.
+- **Xieca 로고**에서 [GlassomUI](https://github.com/kimbad1992/GlassomUI)의 **Prism**과 **Dew**를 선택하세요. 불투명도는 스타일별로 기억합니다. 기본값은 Prism 20%, Dew 50%입니다.
+
+이번 변경은 화면에만 적용됩니다. 저장 사진에는 줌 바와 유리 효과가 들어가지 않습니다. [촬영 화면 사용법](guide/shooting.md#촬영-화면)
+
+## 주요 기능
 
 ### 이미 찍은 사진 보정하기
 
@@ -27,10 +35,6 @@ Xiaomi 17 Ultra용 독립 Android 카메라 앱입니다. **M9·M10-R**으로 �
 상단 **Xieca 로고 → 앱 업데이트**에서 자동 확인과 Wi-Fi 자동 다운로드를 켜거나 끌 수 있습니다. 기본 설정에서는 하루 한 번 GitHub의 최신 정식 버전을 확인하고, 종량제가 아닌 Wi-Fi에서 설치 파일을 받습니다. 준비되면 로고 옆에 점이 표시됩니다.
 
 **업데이트 설치**를 누르고 Android에서 직접 승인하세요. 앱은 설치 전 파일과 서명을 검사합니다. 사진을 저장하거나 보정하는 동안에는 설치를 미룹니다. [업데이트 방법](guide/releases.md#앱에서-업데이트하기) · [네트워크와 권한](guide/privacy.md)
-
-### 촬영 화면 바꾸기
-
-상단 **Xieca 로고**를 누르면 유리 효과의 불투명도를 조절할 수 있습니다. 기본값은 **20%**입니다. 격자와 야간 버튼은 상단 메뉴 아래에 있고, 배율을 바꿀 때는 선택 표시가 렌즈처럼 움직입니다. 화면 효과는 저장 사진에 들어가지 않습니다.
 
 ## 처음 설치한다면
 
@@ -66,7 +70,7 @@ Xiaomi 17 Ultra와 18 Pro Max의 기본 카메라에서 촬영, 색상 처리, �
 
 **35 mm에서도 두 렌즈로 깊이를 측정하나요?**
 
-1.1.2의 35 mm와 75 mm 모두 제조사 카메라에서 받은 사진 한 장으로 깊이를 추정합니다. 카메라가 그 사진을 만드는 과정에서 여러 프레임을 합성할 수 있습니다. 손이나 안경테의 경계가 어색하면 [PRO 보케 촬영 팁](guide/shooting.md#pro-보케)을 참고하세요.
+35 mm와 75 mm 모두 제조사 카메라에서 받은 사진 한 장으로 깊이를 추정합니다. 카메라가 그 사진을 만드는 과정에서 여러 프레임을 합성할 수 있습니다. 손이나 안경테의 경계가 어색하면 [PRO 보케 촬영 팁](guide/shooting.md#pro-보케)을 참고하세요.
 
 **야간에 High가 표시돼도 괜찮나요?**
 
@@ -78,7 +82,7 @@ Xiaomi 17 Ultra와 18 Pro Max의 기본 카메라에서 촬영, 색상 처리, �
 - [촬영 가이드](guide/shooting.md) · 배율, 근접 촬영, 야간, PRO 보케, 저장 재시도
 - [사진 처리 방식](guide/processing.md) · YUV와 JPEG 입력, High와 Low 선택, NPU, HDR
 - [개인정보와 사진 관리](guide/privacy.md) · 권한, 사진 저장 위치, 임시 원본, 공유 시 주의점
-- [배포 현황과 지원 범위](guide/releases.md) · 1.1.2 설치, 자동 업데이트, 서명 확인, 지원 기기
+- [배포 현황과 지원 범위](guide/releases.md) · 1.1.3 설치, 자동 업데이트, 서명 확인, 지원 기기
 
 ## 라이선스와 권리
 

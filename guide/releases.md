@@ -1,32 +1,34 @@
 [Xieca Essential](https://github.com/kimbad1992/xieca-essential) / 배포 현황과 지원 범위
 
-# Xieca Essential 1.1.2
+# Xieca Essential 1.1.3
 
-**[Xieca Essential 1.1.2 APK 다운로드](https://github.com/kimbad1992/xieca-essential/releases/download/v1.1.2/Xieca-Essential-1.1.2.apk)** · 532.5 MiB · `arm64-v8a` · [릴리스 노트](https://github.com/kimbad1992/xieca-essential/releases/tag/v1.1.2)
+**[Xieca Essential 1.1.3 APK 다운로드](https://github.com/kimbad1992/xieca-essential/releases/download/v1.1.3/Xieca-Essential-1.1.3.apk)** · 532.6 MiB · `arm64-v8a` · [릴리스 노트](https://github.com/kimbad1992/xieca-essential/releases/tag/v1.1.3)
 
 > **배포 안내**
 > 권리자 요청이나 라이선스 문제 등이 발생하면 사전 안내 없이 언제든 APK 배포를 중단하거나 이 저장소를 폐쇄할 수 있습니다.
 
-## 1.1.2 변경 내역
+## 1.1.3 변경 내역
 
-- **[갤러리 보정](gallery.md)**으로 기존 사진 여러 장에 같은 필터를 적용할 수 있습니다. 보정 전후를 비교해 선택한 결과만 **Xieca Edited** 앨범에 저장합니다.
-- **앱 업데이트**에서 최신 정식 버전을 확인하고 Wi-Fi로 받을 수 있습니다. 필요하면 다운로드를 일시 정지했다가 이어받으세요.
-- **촬영 화면**의 유리 불투명도는 기본 20%입니다. Xieca 로고에서 조절할 수 있습니다. 배율 선택 표시가 이동하고 격자와 야간 모드는 각각의 버튼으로 조작합니다.
+- 일반 사진의 줌 바와 PRO 보케의 화각·조리개 조작부를 미리보기 안쪽 하단에 맞췄습니다. 위아래의 검은 배경은 고정됩니다.
+- 상단 **Xieca 로고**에서 **Prism**과 **Dew**를 선택할 수 있습니다. 두 스타일은 불투명도를 따로 기억합니다.
+- 사진 처리 모델과 네이티브 라이브러리는 1.1.2와 같습니다. [촬영 화면 사용법](shooting.md#촬영-화면)
+
+**1.1.2를 사용한다면 [앱에서 업데이트하기](#앱에서-업데이트하기)를 따라 주세요.**
 
 ## 처음 설치하거나 1.1.1 이하에서 업데이트하기
 
-**1.1.1 이하에는 앱 내 업데이트 기능이 없어 1.1.2를 직접 받아야 합니다.**
+1.1.1 이하에서는 설치 파일을 직접 받아 기존 앱 위에 설치하세요.
 
 1. 이전 정식판을 쓰고 있다면 **사진 ▾ → 최근 처리 정보**에서 **재처리 대기 없음**을 확인합니다.
-2. 위 APK 링크를 누르거나 [v1.1.2 릴리스](https://github.com/kimbad1992/xieca-essential/releases/tag/v1.1.2)의 **Assets**에서 `Xieca-Essential-1.1.2.apk`를 선택합니다.
+2. 위 APK 링크를 누르거나 [v1.1.3 릴리스](https://github.com/kimbad1992/xieca-essential/releases/tag/v1.1.3)의 **Assets**에서 `Xieca-Essential-1.1.3.apk`를 선택합니다.
 3. 받은 APK를 열어 **설치** 또는 **업데이트**를 누릅니다. 이전 정식판과 인증서가 같으므로 기존 앱을 지울 필요가 없습니다.
-4. 앱을 열고 **Xieca 로고 → 앱 업데이트**에서 버전이 **1.1.2**인지 확인하세요. 처음 촬영할 때는 카메라 권한이 필요합니다.
+4. 앱을 열고 **Xieca 로고 → 앱 업데이트**에서 버전이 **1.1.3**인지 확인하세요. 처음 촬영할 때는 카메라 권한이 필요합니다.
 
 설치가 거부되면 설치된 앱의 이름과 버전, 받은 파일의 서명을 먼저 확인하세요. 기존 앱을 지우거나 데이터를 초기화하면 아직 저장하지 않은 사진이나 보정 결과를 잃을 수 있습니다.
 
 ## 앱에서 업데이트하기
 
-1.1.2를 설치한 뒤에는 **Xieca 로고 → 앱 업데이트**를 엽니다.
+1.1.2부터 지원합니다. **Xieca 로고 → 앱 업데이트 → 지금 확인**을 누르세요. 파일이 준비되면 **업데이트 설치**를 누르고 Android에서 승인합니다.
 
 | 설정 또는 버튼 | 동작 |
 | --- | --- |
@@ -39,17 +41,17 @@
 
 새 버전이 있으면 로고 옆에 점이 표시됩니다. 알림을 허용하면 다운로드 완료 알림을 눌러 앱 업데이트 화면으로 이동할 수도 있습니다. 앱 안에서 처음 업데이트할 때 Xieca Essential의 앱 설치 허용 설정이 열릴 수 있습니다. 설치를 취소해도 받은 APK는 남습니다.
 
-사진 저장과 갤러리 보정을 먼저 마치고, 설치 파일과 Android의 설치용 사본을 보관할 여유 공간을 확보하세요. 1.1.2와 비슷한 용량의 업데이트는 다운로드 시작 시 약 1.32GB의 공간이 필요합니다. [권한과 보관 정보](privacy.md)
+사진 저장과 갤러리 보정을 먼저 마치고, 설치 파일과 Android의 설치용 사본을 보관할 여유 공간을 확보하세요. 이번 버전은 다운로드 시작 시 약 1.32GB의 공간이 필요합니다. [권한과 보관 정보](privacy.md)
 
 ## 파일과 서명 확인
 
 | 항목 | 값 |
 | --- | --- |
-| 버전 | 1.1.2 (112) |
-| 파일 | `Xieca-Essential-1.1.2.apk` |
+| 버전 | 1.1.3 (113) |
+| 파일 | `Xieca-Essential-1.1.3.apk` |
 | 아키텍처 | `arm64-v8a` |
-| 크기 | 532.5 MiB (558,417,203바이트) |
-| APK SHA-256 | `9ca58f6dbf2b6029ce3005ffb61f787b196654485b05304542ccea6ffc7e91b7` |
+| 크기 | 532.6 MiB (558,445,875바이트) |
+| APK SHA-256 | `90ba704e7a75aadf4c79ed3fb329223d05812716265052c5dd9b3a988c8561f5` |
 | 서명 인증서 SHA-256 | `15ed4173247f6b7884cb58229028be5fa9cb2879f7639fde490c2a9dbcf676ad` |
 
 ## 지원 기기와 확인 범위
@@ -57,12 +59,13 @@
 개발 기준은 **Xiaomi 17 Ultra의 후면 카메라**입니다. 기기 내 AI 처리와 Qualcomm NPU 가속을 사용합니다. OS와 제조사 카메라 확장 버전에 따라 야간 모드, 근접 렌즈 전환, HDR 출력이 달라질 수 있습니다. 다른 기종의 호환성은 확인되지 않았습니다.
 
 - 정식 APK의 앱 ID, 서명, 권한, 파일 구성과 모델을 확인했습니다.
-- 17 Ultra의 개발판에서는 합성 사진으로 필터 5종, 20장 일괄 처리와 7장 선택 저장을 확인했습니다. 고해상도 사진은 장면과 기기 상태에 따라 처리 시간과 결과가 달라질 수 있습니다.
+- 1.1.3의 줌 바 위치와 배율 전환, PRO 조작부 배치, 두 스타일은 Android 가상 기기의 두 화면 크기에서 확인했습니다. 17 Ultra에서 새 화면으로 촬영하는 검사는 아직 진행하지 않았습니다.
+- 이전 17 Ultra 개발판에서는 합성 사진으로 필터 5종, 20장 일괄 처리와 7장 선택 저장을 확인했습니다. 고해상도 사진은 장면과 기기 상태에 따라 처리 시간과 결과가 달라질 수 있습니다.
 - 자동 확인, 다운로드, 이어받기와 설치 승인 화면은 Android 가상 기기에서 시험했습니다. 17 Ultra에서 다음 정식 버전으로 앱 내 설치를 완료하는 과정은 아직 확인하지 않았습니다.
 
 ## 이전 릴리스
 
-[1.1.1](https://github.com/kimbad1992/xieca-essential/releases/tag/v1.1.1) · [1.1.0](https://github.com/kimbad1992/xieca-essential/releases/tag/v1.1.0) · [1.0.1](https://github.com/kimbad1992/xieca-essential/releases/tag/v1.0.1) · [1.0.0](https://github.com/kimbad1992/xieca-essential/releases/tag/v1.0.0)
+[1.1.2](https://github.com/kimbad1992/xieca-essential/releases/tag/v1.1.2) · [1.1.1](https://github.com/kimbad1992/xieca-essential/releases/tag/v1.1.1) · [1.1.0](https://github.com/kimbad1992/xieca-essential/releases/tag/v1.1.0) · [1.0.1](https://github.com/kimbad1992/xieca-essential/releases/tag/v1.0.1) · [1.0.0](https://github.com/kimbad1992/xieca-essential/releases/tag/v1.0.0)
 
 릴리스에는 서명한 APK를 첨부합니다. 앱 소스 코드와 별도의 모델 파일은 제공하지 않습니다. 문서에 적용되는 MIT 라이선스와 APK에 포함된 제3자 자료의 권리 범위는 [제3자 권리 고지](https://github.com/kimbad1992/xieca-essential/blob/main/NOTICE.md)에서 확인할 수 있습니다.
 
